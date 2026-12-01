@@ -2,7 +2,7 @@
 
 SANA-II network driver for the on-board dual Gigabit Ethernet
 (Broadcom BCM5780, PCI 14e4:166a) of the **PowerMac G5 PowerMac11,2**
-under **MorphOS 3.x**.
+under **MorphOS 3.21 or newer** (it does not work on MorphOS 3.20).
 
 MorphOS supports the on-board Ethernet of the G5 only on PowerMac7,x
 models. This driver makes the on-board ports usable on PowerMac11,2.
